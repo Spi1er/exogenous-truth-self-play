@@ -1,0 +1,45 @@
+{
+  "note": "Historical sources are not publicly bundled. These hashes identify the reviewed evidence; they are not independently reproducible experiment artifacts.",
+  "sources": [
+    {
+      "id": "E1",
+      "archive_relative_path": "results/sqlm/reproduction_report.md",
+      "sha256": "0c9a5418f76a78e3ac44758c2ac18e52dba719c17ad054780ce8ee17db52a770"
+    },
+    {
+      "id": "E2",
+      "archive_relative_path": "results/rzero/rzero_v1_analysis_report.md",
+      "sha256": "98241ec2158038dfdb031da0477cd2b3bae717f02a621013c0b9596d8eb29051"
+    },
+    {
+      "id": "E3",
+      "archive_relative_path": "results/pseudo_label_audit/conditional_method_diversity_report.md",
+      "sha256": "bd89b0a535c3306ec9071b1d3f9fadd661464ba4aaf3c7378f7844b900934140"
+    },
+    {
+      "id": "E4",
+      "archive_relative_path": "results/pseudo_label_audit/gradient_direction_report.md",
+      "sha256": "915ac0532d78eb86a25843ad773e403f2c78dd4fabde2ffd27f0c095b6118cba"
+    },
+    {
+      "id": "E5",
+      "archive_relative_path": "results/pseudo_label_audit/self_play_entropy_gradient_reliability_report_zh.md",
+      "sha256": "7b65621189490413a414efa9db1228e4afeba0132938ee7ebf0b2b6e757ce97f"
+    },
+    {
+      "id": "E6",
+      "archive_relative_path": "results/rzero/learning_progress_round1_analysis.md",
+      "sha256": "6a02bc5ea09e21db1e368237684d3fe1d9491c2a1fd70d80a811fdb854b6ae3e"
+    },
+    {
+      "id": "E7",
+      "archive_relative_path": "results/exogenous_truth/paired_128_summary.json",
+      "sha256": "c166289624710fdb5420cf57ff82cca4e33e9a1779e3dff8025adcdb289337a6"
+    },
+    {
+      "id": "E8",
+      "archive_relative_path": "results/exogenous_truth/nondegenerate_64_summary.json",
+      "sha256": "7148502070949da701292d4cde553ed1427f055c7ca4d3bbf942e807d996a27c"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "source": "Internship handoff archive, standalone Exogenous-Truth project, recorded revision a3ab1dd",
+  "policy": "These selected source and test files are byte-for-byte copies. Documentation and examples were created for the December 2026 portfolio.",
+  "files": [
+    {
+      "file": "src/exogenous_truth/__init__.py",
+      "sha256": "7d5d63508a47f63b65ad8416ec345bf043c9906897d238a3215b22df374a5e10"
+    },
+    {
+      "file": "src/exogenous_truth/answer_parsing.py",
+      "sha256": "d3f0d0f96ee5bed7be6c914f45e53b742171a9b315fe3d93d27deaab026d189b"
+    },
+    {
+      "file": "src/exogenous_truth/compatibility.py",
+      "sha256": "e96fc6aaf9207e06678e93214a293ab86f6af5c3582401fa88eb4a150b50e7d2"
+    },
+    {
+      "file": "src/exogenous_truth/config.py",
+      "sha256": "e1bfb9fead4d29fc2639ddedab20d289892df6baeb7398d5a7559100dab1f233"
+    },
+    {
+      "file": "src/exogenous_truth/equivalence.py",
+      "sha256": "aa0296382c48b165bd1e383c4d052f1cbcda8547421c3678c3346c0a389a4305"
+    },
+    {
+      "file": "src/exogenous_truth/formal_solver.py",
+      "sha256": "0380e92b4488d59e4c35dbaac76354c52dc3dfb9ecbcac68198f129c90d6414b"
+    },
+    {
+      "file": "src/exogenous_truth/jsonl.py",
+      "sha256": "f7b4226d72d4fac77b1b78aa4699f61f465acd67f75defd3c7aff47990aea286"
+    },
+    {
+      "file": "src/exogenous_truth/models.py",
+      "sha256": "cd5059780896ff8a13621a5b49446d809915b20faed179bc94cf7fe342c0567a"
+    },
+    {
+      "file": "src/exogenous_truth/phase2_versions.py",
+      "sha256": "dbcbee0c4a0b712bd144d752c3331ec788d324a54351c36d205c7766c4e30789"
+    },
+    {
+      "file": "src/exogenous_truth/problem_ast.py",
+      "sha256": "64bcbb70d8f8286072beb2b07da8cf20c0f7d913a0535e96aa19dae31d2871ac"
+    },
+    {
+      "file": "src/exogenous_truth/problem_canonical.py",
+      "sha256": "59427ada4d588c468f8e3945b21efd9d30b151d2134775b4f63ad19459481444"
+    },
+    {
+      "file": "src/exogenous_truth/problem_checker.py",
+      "sha256": "8b3dbb1cd86bffb9105035af81958cfe6d4b844a217011859efa0b37782c8247"
+    },
+    {
+      "file": "src/exogenous_truth/problem_dsl.py",
+      "sha256": "4fe2b5b6620fd2391e919af64482837bfb5d0efc75c465636031902d0b94c7a4"
+    },
+    {
+      "file": "src/exogenous_truth/problem_pipeline.py",
+      "sha256": "c93d23813baf73d41ddbf65d5fa0d4dabf2d4dd952222014bc170a5779a7fa7d"
+    },
+    {
+      "file": "src/exogenous_truth/problem_renderer.py",
+      "sha256": "2c45c6495114927bfbdde236d375a83bfa10e57242f853b296798edb326daa59"
+    },
+    {
+      "file": "src/exogenous_truth/problem_results.py",
+      "sha256": "be5ab0469a229632177f18f6c6003c37223da4b6cba3e49bfadccdd6618c0a4b"
+    },
+    {
+      "file": "src/exogenous_truth/problem_transport.py",
+      "sha256": "8607d4a07cd228e9e753edfb85d77538dfffe4654ffb80c783268f4ce4dcfea5"
+    },
+    {
+      "file": "src/exogenous_truth/problem_verifier.py",
+      "sha256": "3e097bc5bea4fa7cf7c881298f2ca6d0d13c9756e29837ebbfc81051d10dfdf8"
+    },
+    {
+      "file": "src/exogenous_truth/proposer_evaluation_config.py",
+      "sha256": "eb187eeaf758e692a5166fa8c51aacd745582373802e35a301917568d8fdf1a5"
+    },
+    {
+      "file": "src/exogenous_truth/proposer_prompts.py",
+      "sha256": "8a175d8dc75fd1c14eb6ca0a085c97af057edfb04851e10a45a6c79b2a46cff8"
+    },
+    {
+      "file": "src/exogenous_truth/proposer_view.py",
+      "sha256": "bcbce8b470df14c8168afc314d23809c179ce93dc6c431d0172f27975258d535"
+    },
+    {
+      "file": "src/exogenous_truth/sampler.py",
+      "sha256": "450adc27bf40e4f97cc74ff3372bd57bbb818b744daad996f80dbf9469bb38c4"
+    },
+    {
+      "file": "src/exogenous_truth/solver_handoff.py",
+      "sha256": "e84ea86f6a04d78efd8864777af4222617423382faad1b87d6f54502b328a33b"
+    },
+    {
+      "file": "src/exogenous_truth/solver_rollouts.py",
+      "sha256": "3f5060dcf1953a75c326119111c7d8739f4164f30973459decc4e349fbf2c560"
+    },
+    {
+      "file": "src/exogenous_truth/truth_sampling.py",
+      "sha256": "b147e41ac8cf22b2e89ee66c6aeb61e4c60987d16b3e820940e8438fdda91e79"
+    },
+    {
+      "file": "tests/exogenous_truth/test_formal_solver_and_verifier.py",
+      "sha256": "1c6c8183c0c5bd91777a3ff52fce3ede0ab44b7466f611ff8c58952344b8bdf9"
+    },
+    {
+      "file": "tests/exogenous_truth/test_jsonl.py",
+      "sha256": "fd8c2a23b8a8710a9353cf6a87e998c3bd2349678c9765f7bc7eb77f1b9c16f9"
+    },
+    {
+      "file": "tests/exogenous_truth/test_solver_handoff.py",
+      "sha256": "0cff82ffcb59754fffc1093039e7a1b4dec64e37d49286c56514eb5fa2211222"
+    },
+    {
+      "file": "tests/exogenous_truth/test_compatibility.py",
+      "sha256": "4ba36eb3f25b19666ad9501e35a200a5828c83a5453872f90852a52980f27a71"
+    },
+    {
+      "file": "tests/exogenous_truth/test_proposer_evaluation_config.py",
+      "sha256": "ab3a8c438ca5cc16787851f0c30468512ed6ba15d5e77ea6fc5021d9400a6121"
+    },
+    {
+      "file": "tests/exogenous_truth/test_problem_checker_solve.py",
+      "sha256": "6095798fff81993c9fdf156e64236952bf4a3c7ec73e02abc22048c9ed660ed7"
+    },
+    {
+      "file": "tests/exogenous_truth/test_problem_pipeline.py",
+      "sha256": "0b2a936879365c97273f6ad39527a3e26d87f7036b4311132a2ed555aed87f1d"
+    },
+    {
+      "file": "tests/exogenous_truth/test_problem_transport.py",
+      "sha256": "7590fa19acb9958c20de5b8ff7d7745a0eb18e27adb2dc6975f8144fa1a04f9a"
+    },
+    {
+      "file": "tests/exogenous_truth/test_problem_checker_evaluate.py",
+      "sha256": "2e0a8112554c6a491a0dfca3f39a022f09a9014751d40263b230ab3e9068d9b0"
+    },
+    {
+      "file": "tests/exogenous_truth/test_equivalence.py",
+      "sha256": "6b3fcb432971953c93bc757b1c6ee6540e2eea79622a76bd9493bb0e7b4e6d4a"
+    },
+    {
+      "file": "tests/exogenous_truth/test_truth_sampling.py",
+      "sha256": "a974ae73e7c2152f78e7212a30b9d104b6e12a4ec98b686eaae57d0376bd8b84"
+    },
+    {
+      "file": "tests/exogenous_truth/test_problem_ast.py",
+      "sha256": "02a17c905a6c5e46a66c40a5a157adba8d8c9ae9f5f78b1c103a3fd572a231c3"
+    },
+    {
+      "file": "tests/exogenous_truth/test_models.py",
+      "sha256": "4ad674fa0f95fc5d57448fd0192a4cc793716d3fe61630710b88e78989cabbff"
+    },
+    {
+      "file": "tests/exogenous_truth/test_problem_renderer.py",
+      "sha256": "e2bbe76ffd6544b94dde3bd587f4cb12c1762af2ccee34769aac31b3480b29ba"
+    },
+    {
+      "file": "tests/exogenous_truth/test_proposer_view.py",
+      "sha256": "5bfbe4f22fea47e9a7f80346f4d246737c05e8f6311dc3972756a22fbaf2e2fc"
+    },
+    {
+      "file": "tests/exogenous_truth/test_solver_rollouts.py",
+      "sha256": "9a409aeedf5992ea1d5c14a2c388510ecb16a1cd1fe715112acc9b7492c2f095"
+    },
+    {
+      "file": "tests/exogenous_truth/test_sampler.py",
+      "sha256": "51a13987c51ecaf00a6303379030cbfde9520e1ba8522c50fd6d10e4cbf2c25a"
+    },
+    {
+      "file": "configs/proposer_evaluation/qwen3_8b_base_nondegenerate_64.json",
+      "sha256": "529bf417d25758b3c5233785312a5bc237ed2fc142fd48ba86683da0e870952c"
+    },
+    {
+      "file": "configs/proposer_evaluation/cohorts/nondegenerate_balanced_64.jsonl",
+      "sha256": "159282862d9f6915b08cd0b2316f67136be0f2e56b43e1d96ef16081140ee7cc"
+    }
+  ]
+}
